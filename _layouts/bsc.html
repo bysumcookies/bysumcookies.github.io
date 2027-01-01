@@ -251,9 +251,13 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:poi
 .bsc-article-meta time{font:inherit;color:inherit}
 .bsc-post-meta-dot{display:inline-block;width:3px;height:3px;background:#a1a4ac;border-radius:50%}
 .bsc-post-grid .bsc-article-body{font-size:15px;line-height:1.85;min-width:0}
-.bsc-post-grid .bsc-article-body h2{margin:58px 0 22px;padding:0 0 22px;border-bottom:1px solid #e2e2e2;font-size:30px;line-height:1.3;letter-spacing:-.03em;scroll-margin-top:25px}
-.bsc-post-grid .bsc-article-body h3{font-size:21px;margin:38px 0 16px;line-height:1.4;scroll-margin-top:25px}
-.bsc-post-grid .bsc-article-body :is(h2,h3):first-child{margin-top:20px}
+.bsc-post-grid .bsc-article-body h2{margin:72px 0 22px;padding:0 0 22px;border-bottom:1px solid #e2e2e2;font-size:30px;line-height:1.3;letter-spacing:-.03em;scroll-margin-top:25px}
+.bsc-post-grid .bsc-article-body h3{font-size:21px;margin:48px 0 16px;line-height:1.4;scroll-margin-top:25px}
+/* Only a heading at the start of the article receives the compact top margin.
+   Do not reset headings at the start of subsequent section wrappers. */
+.bsc-post-grid .bsc-article-body > :is(h2,h3):nth-child(1 of :not(style,script,template)),
+.bsc-post-grid .bsc-article-body > :is(div,article,section):nth-child(1 of :not(style,script,template)) > :is(h2,h3):nth-child(1 of :not(style,script,template)),
+.bsc-post-grid .bsc-article-body > :is(div,article):nth-child(1 of :not(style,script,template)) > section:nth-child(1 of :not(style,script,template)) > :is(h2,h3):nth-child(1 of :not(style,script,template)){margin-top:20px}
 .bsc-post-grid .bsc-article-body p{margin:0 0 18px}
 .bsc-post-grid .bsc-article-body ul,.bsc-post-grid .bsc-article-body ol{margin:14px 0 22px;padding-left:24px}
 .bsc-post-grid .bsc-article-body li{margin:6px 0}
