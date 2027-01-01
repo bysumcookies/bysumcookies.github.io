@@ -86,7 +86,7 @@ permalink: /posts/protocol-1/
 <li>네트워크 통신은 하나의 프로토콜이 모든 일을 처리하는 것이 아니라, 계층별로 역할을 나누어 처리한다.</li>
 <li>각 계층의 프로토콜은 자기 계층의 역할에 집중하고, 아래 계층의 기능을 이용해 위 계층에 서비스를 제공한다.</li>
 </ul>
-<p><strong>네트워크 접근 계층</strong></p>
+<p class="bsc-subheading"><strong>네트워크 접근 계층</strong></p>
 <table>
 <tbody>
 <tr>
@@ -114,7 +114,7 @@ permalink: /posts/protocol-1/
 <ul>
 <li>같은 네트워크 안에서 실제로 데이터를 전달하는 규칙과 관련</li>
 </ul>
-<p><strong>인터넷 계층</strong></p>
+<p class="bsc-subheading"><strong>인터넷 계층</strong></p>
 <table>
 <tbody>
 <tr>
@@ -143,7 +143,7 @@ permalink: /posts/protocol-1/
 <li>서로 다른 네트워크 사이에서 목적지까지 패킷을 전달하는 역할</li>
 <li>IP는 패킷을 목적지까지 보내려고 하지만, 전송 성공을 보장하지 않는다.<br/>전송 중 문제가 생겼을 때 그 상태를 알려주는 데 ICMP가 사용된다.</li>
 </ul>
-<p><strong>전송 계층</strong></p>
+<p class="bsc-subheading"><strong>전송 계층</strong></p>
 <table>
 <tbody>
 <tr>
@@ -165,7 +165,7 @@ permalink: /posts/protocol-1/
 <li>핵심은 포트번호, 신뢰성, 연결성</li>
 <li>FTP, SMTP, POP3, IMAP은 응용 계층의 프로토콜이지만, 실제 데이터를 주고 받을 때는 전송 계층의 TCP를 사용한다.</li>
 </ul>
-<p><strong>응용 계층</strong></p>
+<p class="bsc-subheading"><strong>응용 계층</strong></p>
 <table>
 <tbody>
 <tr>
@@ -233,7 +233,7 @@ permalink: /posts/protocol-1/
 </ul>
 </li>
 </ul>
-<p><strong>특징: 제어채널과 데이터채널 분리</strong></p>
+<p class="bsc-subheading"><strong>특징: 제어채널과 데이터채널 분리</strong></p>
 <ul>
 <li>FTP는 연결을 하나만 쓰지 않고, 목적에 따라 연결을 나눈다.</li>
 </ul>
@@ -256,7 +256,7 @@ permalink: /posts/protocol-1/
 </tr>
 </tbody>
 </table>
-<p><strong>동작흐름</strong></p>
+<p class="bsc-subheading"><strong>동작흐름</strong></p>
 <ul>
 <li>예를 들면 사용자가 FTP 서버에서 파일을 다운로드할 때:
 <ol>
@@ -272,7 +272,7 @@ permalink: /posts/protocol-1/
 </li>
 <li>FTP는 명령을 주고받는 통로와 실제 파일이 이동하는 통로가 분리되어 있기 때문에, 제어채널 연결과 데이터채널 연결이 순차적으로 각각 필요하다.</li>
 </ul>
-<p><strong>모드종류</strong></p>
+<p class="bsc-subheading"><strong>모드종류</strong></p>
 <ul>
 <li>FTP는 데이터채널을 여는 방식에 따라 Active Mode/Passive Mode로 나뉜다.</li>
 </ul>
@@ -299,7 +299,7 @@ permalink: /posts/protocol-1/
 </tbody>
 </table>
 </div>
-<p><strong>보안관점</strong></p>
+<p class="bsc-subheading"><strong>보안관점</strong></p>
 <ul>
 <li>FTP는 전통적으로 사용자 이름, 비밀번호, 파일 내용이 평문으로 오갈 수 있어서 보안에 취약하다.</li>
 <li>그래서 실제 운영 환경에서는 보안이 필요한 경우 FTPS/SFTP 같은 대안을 사용한다.</li>
@@ -307,9 +307,9 @@ permalink: /posts/protocol-1/
 </ul>
 
 <h2 id="section-04">4. 이메일 프로토콜: SMTP/POP3/IMAP</h2>
-<p><strong>이메일 전송 흐름</strong></p>
+<p class="bsc-subheading"><strong>이메일 전송 흐름</strong></p>
 <blockquote class="flow-quote">보낸 사람 메일 클라이언트<br/>        ↓ SMTP<br/>보낸 사람 메일 서버<br/>        ↓ SMTP<br/>받는 사람 메일 서버<br/>        ↓ POP3 또는 IMAP<br/>받는 사람 메일 클라이언트</blockquote>
-<p><strong>프로토콜별 역할</strong></p>
+<p class="bsc-subheading"><strong>프로토콜별 역할</strong></p>
 <table>
 <tbody>
 <tr>
@@ -530,7 +530,7 @@ permalink: /posts/protocol-1/
 <li>활용 예시: ping, traceroute</li>
 <li>주의점: 보안 정책상 차단될 수 있음</li>
 </ul>
-<p><strong>대표 ICMP 메시지</strong></p>
+<p class="bsc-subheading"><strong>대표 ICMP 메시지</strong></p>
 <table>
 <tbody>
 <tr>
@@ -572,7 +572,7 @@ permalink: /posts/protocol-1/
 </table>
 
 <h2 id="section-10">6. 정리</h2>
-<p><strong>계층별 프로토콜과 특징 정리</strong></p>
+<p class="bsc-subheading"><strong>계층별 프로토콜과 특징 정리</strong></p>
 <div class="table-scroll table-wide"><table>
 <tbody>
 <tr>
@@ -608,7 +608,7 @@ permalink: /posts/protocol-1/
 </tbody>
 </table>
 </div>
-<p><strong>프로토콜 포트 번호 정리</strong></p>
+<p class="bsc-subheading"><strong>프로토콜 포트 번호 정리</strong></p>
 <table>
 <tbody>
 <tr>
