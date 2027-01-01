@@ -42,6 +42,7 @@ defaults:
 
 exclude:
   - README.md
+  - AGENTS.md
   - LICENSE
   - tools
   - scripts
